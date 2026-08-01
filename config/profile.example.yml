@@ -3,68 +3,102 @@
 # This is the single source of truth for your personal data across all modes.
 
 candidate:
-  full_name: "Jane Smith"
-  email: "jane@example.com"
-  phone: "+1-555-0123"
-  location: "San Francisco, CA"
-  linkedin: "linkedin.com/in/janesmith"
+  full_name: "Devansh Aryan"
+  email: "devansh123aryan@gmail.com"
+  phone: "+91-7856834376"
+  location: "Bengaluru , India"
+  linkedin: "linkedin.com/in/devansh-aryan/"
   portfolio_url: "https://janesmith.dev"
-  github: "github.com/janesmith"
-  twitter: "https://x.com/janesmith"
+  github: "github.com/devansharyan123"
+  twitter: "https://x.com/devansh_1909"
 
 target_roles:
   # Your North Star roles — what you're optimizing for
+ # Target Roles
+target_roles:
   primary:
-    - "Senior AI Engineer"
-    - "Staff ML Engineer"
-  # Archetypes help the evaluation system score fit
-  archetypes:
-    - name: "AI/ML Engineer"
-      level: "Senior/Staff"
-      fit: "primary"        # primary = dream role, secondary = good fit, adjacent = stretch
-    - name: "AI Product Manager"
-      level: "Senior"
-      fit: "secondary"
-    - name: "Solutions Architect"
-      level: "Mid-Senior"
-      fit: "adjacent"
+    - "Software Engineer"
+    - "Full Stack Developer"
+    - "Backend Engineer"
+    - "AI Engineer"
+    - "Associate Software Engineer"
+
+# Archetypes help the evaluation system score fit
+archetypes:
+  - name: "Full Stack Developer"
+    level: "Entry-level"
+    fit: "primary"            # Your core strength with Next.js, React, Tailwind, and Node/Go/Python backends
+    
+  - name: "Backend Engineer"
+    level: "Entry-level"
+    fit: "primary"            # Strong match with your AWS (Lambda/Fargate), PostgreSQL, and API-building experience
+    
+  - name: "AI/ML Engineer"
+    level: "Entry-level"
+    fit: "primary"            # Highly relevant due to your sandboxed MCP execution, Inngest, and AI SaaS experience
+    
+  - name: "Software Engineer (Generalist)"
+    level: "Entry-level"
+    fit: "primary"            # Perfect for standard fresher/graduate software engineering hiring tracks
+    
+  - name: "DevOps / Cloud Engineer"
+    level: "Entry-level"
+    fit: "secondary"          # A great adjacent fit because of your Docker, Kubernetes, AWS, and CI/CD security pipeline work
 
 narrative:
   # Your professional headline (1 line)
-  headline: "ML Engineer turned AI product builder"
+  headline: "Full-Stack Engineer & AI Builder | Specializing in Agentic Workflows & Scalable Backends"
+
   # Your exit story — what makes you unique
-  exit_story: "Built and sold my SaaS after 5 years. Now focused on applied AI at scale."
+  exit_story: "A Computer Science graduate who builds high-impact AI applications and developer platforms. From architecting secure, sandboxed MCP execution environments on AWS to engineering multi-step AI video pipelines, I bridge the gap between complex backend systems and modern, fluid user interfaces."
+
   # Your top 3-5 superpowers
   superpowers:
-    - "End-to-end ML pipelines"
-    - "Fast prototyping (idea to prod in 2 weeks)"
-    - "Cross-functional communication"
+    - "AI Integration & Agentic Pipelines (FastAPI, pgvector, Inngest, RAG)"
+    - "Scalable Backend Architecture (Go, Python, AWS Lambda/Fargate, PostgreSQL)"
+    - "Modern Full-Stack Development (Next.js, React, Convex, Monorepos)"
+    - "Automated Security & CI/CD (Multi-stage vulnerability scanning, Docker)"
+
   # Proof points — projects, articles, case studies with measurable impact
   proof_points:
-    - name: "Project Alpha"
-      url: "https://janesmith.dev/project-alpha"
-      hero_metric: "Reduced inference latency 40%"
-    - name: "Open Source Tool"
-      url: "https://github.com/janesmith/tool"
-      hero_metric: "2K+ GitHub stars"
+    - name: "Superbox.ai"
+      url: "https://github.com/devansh123aryan"  # Replace with actual project/repo URL if available
+      hero_metric: "Built 5-step automated security & AWS-sandboxed MCP server execution environment"
+    - name: "Video Genie"
+      url: "https://github.com/devansh123aryan"  # Replace with actual project/repo URL if available
+      hero_metric: "Created Next.js SaaS with automated Inngest background AI generation pipelines"
+    - name: "Hireme Club"
+      url: "https://github.com/devansh123aryan"  # Replace with your portfolio/GitHub
+      hero_metric: "Engineered platform features driving a 500+ candidate signup increase"
+    - name: "Ecotoken"
+      url : "https://she-codes-six.vercel.app/"
+      hero_metric: "implemented a Web3-based carbon credit marketplace."
+      
   # Optional: dashboard/demo URL with credentials
   # dashboard:
   #   url: "https://janesmith.dev/demo"
   #   password: "demo-2026"
 
 compensation:
-  target_range: "$150K-200K"     # Your target total comp
-  currency: "USD"
-  minimum: "$120K"               # Walk-away number
-  location_flexibility: "Remote preferred, 1 week/month on-site possible"
+  target_range: "12-14 LPA"      # Your target total compensation range
+  currency: "INR"                # Indian Rupee
+  minimum: "8 LPA"               # Your walk-away minimum number
+  location_flexibility: "Remote preferred, open to on-site in target tech hubs"
 
 location:
-  country: "United States"
-  city: "San Francisco"
-  timezone: "PST"
+  country: "India"
+  city: "Bengaluru"              # Your base city
+  timezone: "IST"                # Indian Standard Time (GMT+5:30)
   visa_status: "No sponsorship needed"
+  
+  # Providing target cities for the job evaluation engine to match against
+  target_cities:
+    - "Bengaluru"
+    - "Pune"
+    - "Hyderabad"
+    - "Remote"
   # For remote roles outside your country:
-  # onsite_availability: "1 week/month in any city"
+  onsite_availability: "1 week in any city"
 
 cv:
   output_format: "html" # "html" (default) or "latex"

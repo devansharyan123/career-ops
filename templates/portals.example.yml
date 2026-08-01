@@ -105,6 +105,40 @@ title_filter:
 # The scanner extracts title, URL, and company from results.
 
 search_queries:
+  # -- Indian Enterprise Portals (Oracle, Deloitte, Capgemini, etc.) --
+  - name: Oracle India — Entry Level Graduate
+    query: 'site:oracle.com/corporate/careers "Associate Software Engineer" OR "Software Developer" India OR Bengaluru OR Pune'
+    enabled: true
+
+  - name: Deloitte India — Analyst & Developer
+    query: 'site:deloitte.com/careers "Software Engineer" OR "Analyst" India OR Bengaluru OR Hyderabad OR Pune'
+    enabled: true
+
+  - name: Capgemini India — Trainee / Associate
+    query: 'site:capgemini.com/careers "Software Engineer" OR "Associate" India OR Pune OR Bengaluru OR Hyderabad'
+    enabled: true
+
+  # -- General Indian Startups & Portals (Greenhouse/Ashby focused on India/Remote) --
+  - name: Greenhouse India — Entry Software Engineer
+    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "Software Engineer" OR "Full Stack Developer" "Bengaluru" OR "India" OR "Remote"'
+    enabled: true
+
+  - name: Greenhouse India — Backend & AI
+    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "Backend Engineer" OR "AI Engineer" "Bengaluru" OR "India"'
+    enabled: true
+
+  - name: Ashby India — Software & Fullstack
+    query: 'site:jobs.ashbyhq.com "Software Engineer" OR "Developer" "India" OR "Bengaluru" OR "Remote"'
+    enabled: true
+
+  # -- High-Quality Curated Tech Remote Platforms --
+  - name: YC Startups — India/Remote Developer
+    query: 'site:workatastartup.com "Software Engineer" OR "Full Stack" India OR Remote'
+    enabled: true
+
+  - name: Wellfound (formerly AngelList) — India Intern/Junior
+    query: 'site:wellfound.com/jobs "Software Engineer" OR "AI Engineer" India OR Bengaluru OR Remote'
+    enabled: true
   # -- Ashby --
   - name: Ashby — AI PM
     query: 'site:jobs.ashbyhq.com "AI Product Manager" OR "Senior Product Manager AI" remote'
@@ -284,6 +318,70 @@ search_queries:
 # For Greenhouse companies, add api: field for faster structured JSON access.
 
 tracked_companies:
+
+  # -- Target Enterprise MNCs (Highest chance of entry-level volume hires) --
+
+  - name: Oracle
+    careers_url: https://careers.oracle.com
+    scan_method: websearch
+    scan_query: 'site:oracle.com/corporate/careers "Associate Software Engineer" OR "Software Developer" India'
+    enabled: true
+
+  - name: Deloitte
+    careers_url: https://jobsdeloitte.com
+    scan_method: websearch
+    scan_query: 'site:deloitte.com/careers "Analyst" OR "Software" India'
+    enabled: true
+
+  - name: Capgemini
+    careers_url: https://www.capgemini.com/careers
+    scan_method: websearch
+    scan_query: 'site:capgemini.com/careers "Software Engineer" Trainee India'
+    enabled: true
+
+  - name: Accenture India
+    careers_url: https://www.accenture.com/in-en/careers
+    scan_method: websearch
+    scan_query: 'site:accenture.com/in-en/careers "Associate Software Engineer" OR "Packaged App Development"'
+    enabled: true
+
+  - name: Cognizant
+    careers_url: https://careers.cognizant.com/global/en
+    scan_method: websearch
+    scan_query: 'site:careers.cognizant.com "Programmer Analyst Trainee" OR "Engineer" India'
+    enabled: true
+
+  # -- High-Growth SaaS / AI Dev-Tools with strong Bangalore operations --
+
+  - name: Maxim AI
+    careers_url: https://www.getmaxim.ai/careers
+    scan_method: websearch
+    scan_query: '"Maxim AI" OR "getmaxim" careers "engineer"'
+    notes: "AI evaluation and observability platform. Bangalore-based."
+    enabled: true
+
+  - name: Postman
+    careers_url: https://job-boards.greenhouse.io/postman
+    api: https://boards-api.greenhouse.io/v1/boards/postman/jobs
+    notes: "SaaS API platform. Huge Bangalore office. Hires Software Engineer Trainees/Graduates."
+    enabled: true
+
+  - name: Hasura
+    careers_url: https://jobs.lever.co/hasura
+    notes: "Instant GraphQL APIs. Highly developer-centric, strong Bangalore/Remote India presence."
+    enabled: true
+
+  # -- Developer tool integrations you have strong portfolio alignment with --
+
+  - name: Inngest
+    careers_url: https://jobs.ashbyhq.com/inngest
+    notes: "Workflow engine. You used Inngest on Video Genie, giving you a massive edge."
+    enabled: true
+
+  - name: Supabase
+    careers_url: https://jobs.ashbyhq.com/supabase
+    notes: "Open-source Firebase alternative. Remote-first. Strong pgvector/Postgres alignment with your projects."
+    enabled: true
 
   # -- AI Labs & LLM providers --
 
